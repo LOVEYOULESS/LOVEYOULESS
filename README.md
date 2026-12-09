@@ -6,7 +6,12 @@
 <td valign="top">
 <img width="610" height="350" alt="pgserver" src="https://github.com/user-attachments/assets/1abdd918-467f-4d77-9e14-8231b37eebf3" />
 </td>
-<td valign="middle" align="center">
+<td valign="middle" align="center" style="padding: 0;">
+
+<a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5"
+   style="display: block; width: 100%; height: 100%; text-decoration: none; color: #f0bbd4;">
+
+<div style="padding: 20px; line-height: 2.2;">
 
 <p style="line-height: 2.2;">
 ${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$<br/>
