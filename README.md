@@ -1,18 +1,19 @@
-<img width="350" height="40" alt="ctrlpanel" src="https://github.com/user-attachments/assets/931ab6bb-211e-47ee-b589-20ee49836d11" />${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$  
-${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$  
-${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$  
+<img width="350" height="40" alt="ctrlpanel" src="https://github.com/user-attachments/assets/931ab6bb-211e-47ee-b589-20ee49836d11" />
 
-<img width="610" height="350" alt="pgserver" src="https://github.com/user-attachments/assets/1abdd918-467f-4d77-9e14-8231b37eebf3" />   ${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$  
-${\textsf{\color{#f0bbd4}'cause when I was younger}}$  
-${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$  
+<img width="610" height="350" alt="pgserver" src="https://github.com/user-attachments/assets/1abdd918-467f-4d77-9e14-8231b37eebf3" />  
 
-${\textsf{\color{#f0bbd4}but then I realized}}$  
-${\textsf{\color{#f0bbd4}that I was never this stupid !}}$  
 
 <img width="150" height="20" alt="heartfeltgesture" src="https://github.com/user-attachments/assets/56febc9d-98fb-493a-a8fc-55e21400b826" />  its like if you went to the park and complained about all age groups being there LMFAOOO
 
+${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$  
+${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$  
+${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$  
+${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$  
+${\textsf{\color{#f0bbd4}'cause when I was younger}}$  
+${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$ 
+${\textsf{\color{#f0bbd4}but then I realized}}$  
+${\textsf{\color{#f0bbd4}that I was never this stupid !}}$  
 
-  
 PT:
 > do not cover or kiss me unless close, and dont crowd me.  
 > w2i pretty please! im offtab most the time so i wont see your message in public chat.   
