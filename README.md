@@ -8,8 +8,6 @@
 </td>
 <td valign="middle" align="center">
 
-<a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5" style="text-decoration: none; color: #f0bbd4;">
-
 <p style="line-height: 2.2;">
 ${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$<br/>
 ${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$<br/>
