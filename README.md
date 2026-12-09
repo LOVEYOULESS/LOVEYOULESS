@@ -9,7 +9,7 @@ ${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$
 ${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$  
 ${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$  
 
-${\textsf{\color{#f0bbd4}_I try, to empathize with teens_}}$  
+${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$  
 ${\textsf{\color{#f0bbd4}'cause when I was younger}}$  
 ${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$  
 
