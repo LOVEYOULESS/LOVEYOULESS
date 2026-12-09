@@ -8,26 +8,40 @@
 </td>
 <td valign="middle" align="center">
 
-  
+<a href="[https://YOUR-LINK-HERE](https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5)" style="text-decoration: none; color: #f0bbd4;">
 
-${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$  
-${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$  
-${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$  
+<p style="line-height: 2.2;">
+${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$<br/>
+${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$<br/>
+${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$
+</p>
 
-\vspace{20pt}
+<br/>
 
-${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$   
-${\textsf{\color{#f0bbd4}'cause when I was younger}}$  
-${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$  
+<p style="line-height: 2.2;">
+${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$<br/>
+${\textsf{\color{#f0bbd4}'cause when I was younger}}$<br/>
+${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$
+</p>
 
-\vspace{20pt}
+<br/>
 
-${\textsf{\color{#f0bbd4}but then I realized}}$  
-${\textsf{\color{#f0bbd4}that I was never this stupid !}}$  
-
+<p style="line-height: 2.2;">
+${\textsf{\color{#f0bbd4}but then I realized}}$<br/>
+${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
+</p>
 
 </td>
 </tr>
 </table>
 
 <img width="150" height="20" alt="heartfeltgesture" src="https://github.com/user-attachments/assets/56febc9d-98fb-493a-a8fc-55e21400b826" /> its like if you went to the park and complained about all age groups being there LMFAOOO
+
+PT:
+>do not cover or kiss me unless close, and dont crowd me.  
+>w2i pretty please! im offtab most the time so i wont see your message in public chat.   
+>c+h is okay if im sitting alone but still ask, and refrain if im sitting with someone else especially my group.   
+>im selectively mute, i wont always answer you.   
+>im comfortable with my group only so i may ignore you for any reason i see fit.  
+>do not copy or inspo off my skins whatsoever.   
+>do not flash your horn in any way near me.
