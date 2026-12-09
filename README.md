@@ -1,3 +1,12 @@
 read this before you go to my strawpage to complain.
+
 <img width="1017" height="624" alt="pgserver" src="https://github.com/user-attachments/assets/1abdd918-467f-4d77-9e14-8231b37eebf3" />
 
+PT:
+do not cover or kiss me unless close, and dont crowd me.
+w2i pretty please! im offtab most the time so i wont see your message in public chat. 
+c+h is okay if im sitting alone but still ask, and refrain if im sitting with someone else especially my group. 
+im selectively mute, i wont always answer you. 
+im comfortable with my group only so i may ignore you for any reason i see fit.
+do not copy or inspo off my skins whatsoever. 
+do not flash your horn in any way near me.
