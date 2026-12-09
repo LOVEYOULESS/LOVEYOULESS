@@ -4,7 +4,16 @@
 
 <img width="150" height="20" alt="heartfeltgesture" src="https://github.com/user-attachments/assets/56febc9d-98fb-493a-a8fc-55e21400b826" />  its like if you went to the park and complained about all age groups being there LMFAOOO
 
-$$\textcolor{red}{Welcome} \space \textcolor{lightblue}{To} \space \textcolor{lightgreen}{Github}$$
+${\textsf{\color{#f0bbd4}why, are kids so fucking stupid?}}$
+${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$
+${\textsf{\color{#f0bbd4}enough, enough, enough?}}$
+
+${\textsf{\color{#f0bbd4}I try, to empathize with teens}}$
+${\textsf{\color{#f0bbd4}'cause when I was younger}}$
+${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$
+
+${\textsf{\color{#f0bbd4}but then I realized}}$
+${\textsf{\color{#f0bbd4}that I was never this stupid}}$
   
 PT:
 > do not cover or kiss me unless close, and dont crowd me.  
