@@ -10,6 +10,7 @@
 <div style="padding: 20px; line-height: 2.2;">
 
 <p style="line-height: 2.2;">
+  
 ${\textsf{\color{#f0bbd4}why, are kids so fucking stupid ?}}$<br/>
 ${\textsf{\color{#f0bbd4}did their parents not beat them hard}}$<br/>
 ${\textsf{\color{#f0bbd4}enough, enough, enough ?}}$
@@ -29,6 +30,7 @@ ${\textsf{\color{#f0bbd4}I was stupid too, too, too}}$
 ${\textsf{\color{#f0bbd4}but then I realized}}$<br/>
 ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 </p>
+
 
 <a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5">
   <img width="20" height="20" alt="pinkswirl" src="https://github.com/user-attachments/assets/4149c580-c7b5-4fc7-85b0-cb6210360a9f" />
