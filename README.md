@@ -33,7 +33,8 @@ ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 
 
 <a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5">
-  <img width="20" height="20" alt="pinkswirl" src="https://github.com/user-attachments/assets/4149c580-c7b5-4fc7-85b0-cb6210360a9f" />
+  <img width="25" height="25" alt="pinkmusicnote" src="https://github.com/user-attachments/assets/65cb5560-732c-4dd4-9afb-8865bebed40f" />
+
    
 </td>
 </tr>
