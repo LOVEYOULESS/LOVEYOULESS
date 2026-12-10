@@ -1,4 +1,4 @@
-<img width="350" height="40" alt="ctrlpanel" src="https://github.com/user-attachments/assets/931ab6bb-211e-47ee-b589-20ee49836d11" />
+<img width="350" height="40" alt="ctrlpanel" src="https://github.com/user-attachments/assets/931ab6bb-211e-47ee-b589-20ee49836d11" /> <img width="88" height="31" alt="a7" src="https://github.com/user-attachments/assets/760c4173-62e0-4865-8e0e-3b0babac08d1" />
 
 <table>
 <tr>
