@@ -6,10 +6,7 @@
 <td valign="top">
 <img width="610" height="350" alt="pgserver" src="https://github.com/user-attachments/assets/1abdd918-467f-4d77-9e14-8231b37eebf3" />
 </td>
-<td valign="middle" align="center" style="padding: 0;">
-
-<a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5"
-   style="display: block; width: 100%; height: 100%; text-decoration: none; color: #f0bbd4;">
+<td valign="middle" align="center">
 
 <div style="padding: 20px; line-height: 2.2;">
 
@@ -34,6 +31,9 @@ ${\textsf{\color{#f0bbd4}but then I realized}}$<br/>
 ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 </p>
 
+<a href="https://youtu.be/PhtwNfUCWIw?si=d9klMMWNRfI5Y2Sx&t=5">
+  <img width="20" height="20" alt="pinkswirl" src="https://github.com/user-attachments/assets/4149c580-c7b5-4fc7-85b0-cb6210360a9f" />
+   
 </td>
 </tr>
 </table>
