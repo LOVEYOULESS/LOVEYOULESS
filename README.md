@@ -45,7 +45,7 @@ ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 PT:
 >do not cover or kiss me unless close, and dont crowd me.  
 >w2i pretty please! im offtab most the time so i wont see your message in public chat.   
->c+h is okay  if im sitting alone (i will most likely approach you myself), but refrain if im sitting with my group.   
+>c+h is okay (i will most likely approach you myself), but refrain if im sitting with my group or move away from you.   
 >im selectively mute, i wont always answer you, but if open to conversation!  
 >im comfortable with my group only so i may ignore you for any reason i see fit. (rule mostly exclusive to OSC area)  
 >do not copy or inspo off my skins whatsoever.   
