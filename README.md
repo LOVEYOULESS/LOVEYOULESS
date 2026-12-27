@@ -45,8 +45,8 @@ ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 PT:
 >do not cover or kiss me unless close, and dont crowd me.  
 >w2i pretty please! im offtab most the time so i wont see your message in public chat.   
-> ^ i might also miss/be unable to reply to your whisper if my pony is asleep for longer than an hour.   
-> i am not the character of the skin im in. do not treat me like so. i will also NOT roleplay with you.
+> ^ i might also miss/be unable to reply to your whisper if my pony is asleep for longer than an hour.    
+> i am not the character of the skin im in. do not treat me like so. i will also NOT roleplay with you.   
 >c+h is okay (i will most likely approach you myself), but refrain if im sitting with my group or move away from you.   
 >im selectively mute, i wont always answer you, but im open to conversation!  
 >im comfortable with my group only so i may ignore you for any reason i see fit. (rule mostly exclusive to OSC area)  
