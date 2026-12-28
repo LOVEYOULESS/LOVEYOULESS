@@ -42,7 +42,7 @@ ${\textsf{\color{#f0bbd4}that I was never this stupid !}}$
 
 <img width="150" height="20" alt="heartfeltgesture" src="https://github.com/user-attachments/assets/56febc9d-98fb-493a-a8fc-55e21400b826" />   !  its like if you went to the park and complained about PEOPLE being there LMFAOOO
 
-PT:
+PT: READ BEFORE INTERACTING
 >do not cover or kiss me unless close, and dont crowd me.  
 >w2i pretty please! im offtab most the time so i wont see your message in public chat.   
 > ^ i might also miss/be unable to reply to your whisper if my pony is asleep for longer than an hour.    
@@ -51,4 +51,5 @@ PT:
 >im selectively mute, i wont always answer you, but im open to conversation!  
 >im comfortable with my group only so i may ignore you for any reason i see fit. (rule mostly exclusive to OSC area)  
 >do not copy or inspo off my skins whatsoever.   
->do not flash your horn in any way near me.
+>do not flash your horn in any way near me.  
+> i block freely.
